@@ -1,0 +1,32 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info
+dist/
+build/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# PyTorch
+*.pth
+*.pt
+*.pkl
+
+# Project specific
+prediction_plot.png
+extracted_text.txt
+model_state.pth
+likelihood_state.pth
+
+# OS
+.DS_Store
+Thumbs.db
